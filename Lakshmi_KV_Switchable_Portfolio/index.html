@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      Lakshmi KV | Résumé
+    </title>
+    <style>
+:root {
+  --ink:#102f31;
+  --paper:#f7f8f2;
+  --line:#c6d1c8;
+  --green:#d6f880
+}
+* {
+  box-sizing:border-box
+}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:1rem/1.55 system-ui,sans-serif
+}
+header,main,footer {
+  max-width:1160px;
+  margin:auto;
+  padding:0 clamp(18px,4vw,56px)
+}
+header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  min-height:80px
+}
+.mark {
+  font-size:1.25rem;
+  font-weight:850;
+  letter-spacing:-.08em;
+  color:inherit;
+  text-decoration:none;
+  border-bottom:4px solid #84ab40
+}
+nav {
+  display:flex;
+  gap:8px
+}
+nav a,button {
+  font:inherit;
+  font-size:.92rem;
+  color:inherit;
+  text-decoration:none;
+  padding:8px 16px;
+  border-radius:30px
+}
+nav [aria-current] {
+  background:var(--ink);
+  color:white
+}
+.hero {
+  position:relative;
+  overflow:hidden;
+  background:#143942;
+  color:white;
+  padding:clamp(28px,5vw,66px);
+  border-radius:18px;
+  isolation:isolate;
+  background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);
+  background-size:28px 28px
+}
+.hero>*:not(.circuit) {
+  position:relative
+}
+.hero h1 {
+  font:500 clamp(3.5rem,8vw,7rem)/1 Georgia,serif;
+  letter-spacing:-.07em;
+  margin:22px 0
+}
+.hero p {
+  margin:0
+}
+.eyebrow,dt,.meta {
+  font:600 .88rem/1.6 ui-monospace,monospace
+}
+.eyebrow {
+  color:var(--green)
+}
+.hero .circuit {
+  position:absolute;
+  right:2%;
+  top:8%;
+  width:36%;
+  height:84%;
+  z-index:-1
+}
+.role {
+  font-size:1.14rem;
+  max-width:58%
+}
+.grid {
+  display:grid;
+  grid-template-columns:1.8fr 1fr;
+  gap:clamp(24px,5vw,68px);
+  margin-top:32px
+}
+section {
+  padding:0 0 24px
+}
+h2 {
+  font:500 2rem/1.2 Georgia,serif;
+  letter-spacing:-.045em;
+  margin:0 0 16px
+}
+h3 {
+  font-size:1.1rem;
+  margin:0
+}
+p {
+  margin:8px 0 14px
+}
+article,.row {
+  border-top:1px solid var(--line);
+  padding:16px 0
+}
+article p {
+  margin-bottom:0
+}
+aside {
+  border-left:1px solid var(--line);
+  padding-left:clamp(20px,3vw,38px)
+}
+.meta,dt {
+  color:#47615e
+}
+.tag {
+  display:inline-block;
+  background:#e3eade;
+  border-radius:5px;
+  padding:3px 9px;
+  margin:3px 3px 2px 0
+}
+.meta {
+  display:block;
+  margin-top:8px
+}
+a {
+  color:inherit;
+  text-underline-offset:3px
+}
+.row {
+  display:grid;
+  grid-template-columns:minmax(100px,1fr) 2fr;
+  gap:16px
+}
+dl {
+  margin:0
+}
+dd {
+  margin:0;
+  overflow-wrap:anywhere
+}
+button {
+  border:1px solid var(--ink);
+  background:transparent;
+  cursor:pointer
+}
+button:hover {
+  background:var(--green)
+}
+footer {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding-top:20px;
+  padding-bottom:32px;
+  margin-top:16px;
+  border-top:1px solid var(--line)
+}
+:focus-visible {
+  outline:3px solid #aa7110;
+  outline-offset:3px
+}
+@media(max-width:700px) {
+  .grid {
+    grid-template-columns:1fr;
+    gap:0
+  }
+  aside {
+    border:0;
+    padding:0
+  }
+  .hero .circuit {
+    width:38%;
+    opacity:.45;
+    right:-6%
+  }
+  .role {
+    max-width:77%
+  }
+  .hero h1 {
+    margin:16px 0
+  }
+  .row {
+    grid-template-columns:1fr 1.6fr
+  }
+}
+@media print {
+  header,footer,.hero .circuit {
+    display:none
+  }
+  .hero {
+    background:white;
+    color:black;
+    padding:0
+  }
+  .eyebrow {
+    color:black
+  }
+  .hero h1 {
+    font-size:36pt
+  }
+  .grid {
+    display:block
+  }
+  .role {
+    max-width:none
+  }
+  aside {
+    border:0;
+    padding:0
+  }
+  section,article {
+    break-inside:avoid
+  }
+}
+address {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 22px;
+  margin-top:22px;
+  font-size:.94rem;
+  font-style:normal;
+  color:#e4eee6
+}
+.skip {
+  position:absolute;
+  left:-9999px
+}
+.skip:focus {
+  position:fixed;
+  left:8px;
+  top:8px;
+  z-index:10;
+  background:white;
+  padding:10px
+}
+article p {
+  max-width:66ch
+}
+.role {
+  line-height:1.4
+}
+@media(min-width:701px) {
+  .row {
+    grid-template-columns:minmax(78px,.7fr) 2fr
+  }
+  .grid:has(dl) {
+    grid-template-columns:1.15fr 1fr
+  }
+}
+@media(max-width:480px) {
+  .hero .circuit {
+    width:27%;
+    height:65%;
+    right:-2%
+  }
+  .hero {
+    padding:26px 20px
+  }
+  address {
+    flex-direction:column
+  }
+  .role {
+    max-width:85%
+  }
+}
+@media print {
+  @page {
+    size:A4;
+    margin:14mm
+  }
+  body {
+    font:10pt/1.35 Arial,sans-serif;
+    color:black
+  }
+  main {
+    padding:0
+  }
+  .hero {
+    border-radius:0;
+    border-bottom:1px solid #666;
+    padding-bottom:8pt
+  }
+  .grid,.grid:has(dl) {
+    display:grid;
+    grid-template-columns:1.6fr 1fr;
+    gap:18pt;
+    margin-top:14pt
+  }
+  .hero h1 {
+    margin:6pt 0
+  }
+  .hero address {
+    color:black;
+    margin-top:5pt
+  }
+  section {
+    padding-bottom:10pt
+  }
+  h2 {
+    font-size:17pt;
+    margin-bottom:6pt
+  }
+  h3 {
+    font-size:11pt
+  }
+  article,.row {
+    padding:5pt 0
+  }
+  .tag,.meta,dt {
+    font-size:9pt
+  }
+  .tag {
+    padding:0 3pt;
+    margin:0
+  }
+  .row {
+    display:block
+  }
+  .hero .circuit,.skip {
+    display:none
+  }
+}
+
+/* The base styles also live in the HTML to support standalone file previews. */
+:root { --paper: #f4f3fa; --ink: #241e36; --line: #dedbe7; --green: #e3ff95; }
+header { min-height: 76px; }
+.mark { color: #4a3190; border-color: #b7a3ea; }
+nav { background: white; border: 1px solid var(--line); border-radius: 34px; padding: 4px; }
+nav [aria-current] { background: #47307e; }
+.hero {
+  background: radial-gradient(ellipse at 93% 85%, #7848b5, transparent 46%), linear-gradient(118deg,#221639,#423071 80%);
+  border-radius: 22px; box-shadow: 0 14px 34px #2a174524;
+}
+.hero h1 { font-weight: 500; }
+.hero .circuit { display: none; }
+.emblem {
+  position: absolute; right: 7%; top: 50%; transform: translateY(-50%) rotate(-10deg);
+  display: grid; place-items: center; width: clamp(110px,17vw,190px); aspect-ratio: 1;
+  border-radius: 32%; border: 1px solid #dccaff99;
+  background: linear-gradient(145deg,#ece0ff,#bda8ed 55%,#9072cb);
+  color: #37224d; box-shadow: 10px 13px 0 #1c123a66;
+  font: italic 500 clamp(35px,5vw,70px)/1 Georgia,serif; letter-spacing: -.09em;
+}
+.hero .emblem { position: absolute; }
+.hero .emblem::after { content: ''; position: absolute; inset: 7%; border: 1px solid #644c8266; border-radius: 31%; }
+.grid { gap: 18px; align-items: start; }
+.grid section {
+  margin-bottom: 18px; padding: clamp(18px,3vw,32px); background: white;
+  border: 1px solid var(--line); border-radius: 16px;
+}
+.grid h2 { color: #423062; }
+aside { padding: 0; border: 0; min-width: 0; }
+.tag { background: #f0ebfb; color: #443466; }
+article { padding: 14px 16px; border: 0; border-left: 3px solid #af98d9; background: #f7f5fb; margin-top: 14px; border-radius: 0 9px 9px 0; }
+article p { margin-bottom: 0; }
+.meta, dt { color: #605371; }
+address a { overflow-wrap: anywhere; }
+@media (max-width: 620px) {
+  .hero .emblem { top: 19px; right: 17px; width: 47px; transform: rotate(-9deg); font-size: 21px; }
+  .hero .eyebrow { padding-right: 46px; }
+  .grid { display: block; }
+}
+@media print {
+  .hero .emblem { display: none; }
+  .hero, .grid section, article { background: white; box-shadow: none; border: 0; }
+  .hero, .hero .eyebrow, .hero .role, .hero address, .hero h1 { color: black; }
+  .grid section, article { padding: 0; margin: 0 0 10pt; }
+  .hero { padding: 0; }
+}
+
+header { position: sticky; top: 0; z-index: 5; background: var(--paper); }
+.view-switch {
+  display: grid; grid-template-columns: 1fr 1fr; position: relative;
+  width: min(295px, 72%); isolation: isolate; gap: 0; padding: 5px;
+  border: 1px solid #c9bfdb; box-shadow: 0 3px 9px #31244512;
+}
+.view-switch::before {
+  content: ""; position: absolute; z-index: -1; top: 5px; bottom: 5px;
+  left: 5px; width: calc(50% - 5px); border-radius: 100px;
+  background: linear-gradient(110deg,#372356,#693b91);
+  transition: transform .28s ease;
+}
+body[data-view="biodata"] .view-switch::before { transform: translateX(100%); }
+.view-switch a { display:flex; align-items:center; justify-content:center; gap:7px; padding:9px 4px; font-weight:650; }
+.view-switch [aria-current] { background: transparent; color: white; }
+.view-switch svg { width: 17px; height: 17px; }
+body[data-view="biodata"] .hero { background: radial-gradient(ellipse at 90% 75%,#237c80,transparent 50%),linear-gradient(115deg,#132f43,#204c62); }
+body[data-view="biodata"] .emblem { background:linear-gradient(145deg,#d9ffe9,#87d5bf); color:#164940; }
+main { scroll-margin-top: 85px; }
+@keyframes reveal-sheet { from { opacity:.45; transform:translateX(var(--enter,12px)); } to { opacity:1; transform:translateX(0); } }
+@media (prefers-reduced-motion:no-preference) { main.entering { animation: reveal-sheet .3s ease-out; } }
+@media (prefers-reduced-motion:reduce) { .view-switch::before {transition:none;} }
+@media print { header {display:none;} body[data-view="biodata"] .hero {background:white;} }
+</style>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body data-view="resume">
+    <a class="skip" href="#content">
+      Skip to content
+    </a>
+    <header>
+      <a class="mark" href="index.html" aria-label="Lakshmi KV home">
+        LKV
+      </a>
+      <nav class="view-switch" aria-label="Portfolio pages">
+        <a data-view="resume" href="index.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 2h9l4 4v14H5z M8 10h7 M8 14h7"/></svg>Résumé</a>
+        <a data-view="biodata" href="biodata.html"><svg aria-hidden="true" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="18" height="14" rx="2"/><circle cx="8" cy="9" r="2"/><path d="M4 15q4-6 8 0 M14 9h3 M14 13h3"/></svg>Bio-data</a>
+      </nav>
+    </header>
+    <main id="content">
+      <div class="hero">
+        <span class="emblem" aria-hidden="true">LK</span>
+        <p class="eyebrow">
+          Résumé · Bengaluru, India
+        </p>
+        <h1>
+          Lakshmi KV
+        </h1>
+        <p class="role">
+          Computer Science
+          &amp;
+          Engineering student
+        </p>
+        <address>
+          <a href="mailto:lakshmikv21006@gmail.com">
+            lakshmikv21006@gmail.com
+          </a>
+          <a href="tel:+919845641736">
+            9845641736
+          </a>
+        </address>
+      </div>
+      <div class="grid">
+        <div>
+          <section>
+            <h2>
+              Profile
+            </h2>
+            <p>
+              Third-year engineering student with a foundation in Python, data structures and machine learning. Projects include a sensor-controlled parking gate and a facial expression classifier.
+            </p>
+          </section>
+          <section>
+            <h2>
+              Engineering projects
+            </h2>
+            <article>
+              <h3>
+                Smart Parking System
+              </h3>
+              <p>
+                Built an Arduino-based system that uses sensors to detect occupied slots. The gate opens when a space is available and stays closed when the parking area is full.
+              </p>
+            </article>
+            <article>
+              <h3>
+                Emotion Recognition Using CNN
+              </h3>
+              <p>
+                Worked on a convolutional neural network that classifies emotions from facial expressions using image-based features.
+              </p>
+            </article>
+          </section>
+          <section>
+            <h2>
+              Education
+            </h2>
+            <h3>
+              Bachelor of Engineering in Computer Science
+              &amp;
+              Engineering
+            </h3>
+            <p>
+              East Point College of Engineering, Bengaluru
+            </p>
+            <span class="meta">
+              Relevant coursework
+            </span>
+            <p>
+              Data Structures
+              &amp;
+              Algorithms, Database Management Systems, Operating Systems, Machine Learning, Computer Networks and Software Engineering.
+            </p>
+          </section>
+        </div>
+        <aside>
+          <section>
+            <h2>
+              Technical skills
+            </h2>
+            <span class="meta">
+              Programming
+            </span>
+            <span class="tag">
+              Python
+            </span>
+            <span class="tag">
+              Java
+            </span>
+            <span class="tag">
+              C
+            </span>
+            <span class="tag">
+              C++
+            </span>
+            <span class="tag">
+              JavaScript
+            </span>
+            <span class="tag">
+              SQL
+            </span>
+            <span class="meta">
+              Frameworks
+              &
+              tools
+            </span>
+            <span class="tag">
+              React.js
+            </span>
+            <span class="tag">
+              Node.js
+            </span>
+            <span class="tag">
+              Express
+            </span>
+            <span class="tag">
+              Flask
+            </span>
+            <span class="meta">
+              Cloud
+              &
+              development
+            </span>
+            <span class="tag">
+              Git
+            </span>
+            <span class="tag">
+              AWS
+            </span>
+            <span class="tag">
+              Linux
+            </span>
+            <span class="meta">
+              Databases
+            </span>
+            <span class="tag">
+              MongoDB
+            </span>
+            <span class="tag">
+              SQL
+            </span>
+          </section>
+          <section>
+            <h2>
+              Certifications
+            </h2>
+            <article>
+              <h3>
+                AWS Certified Cloud Practitioner
+              </h3>
+              <p>
+                Amazon Web Services · 2026
+              </p>
+            </article>
+            <article>
+              <h3>
+                Data Structures and Algorithms in C
+              </h3>
+              <p>
+                NPTEL
+              </p>
+            </article>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <span>
+        Lakshmi KV · Résumé
+      </span>
+      <button type="button" data-print hidden>
+        Print résumé
+      </button>
+    </footer>
+  <template data-view="biodata">
+      <div class="hero">
+        <span class="emblem" aria-hidden="true">LK</span>
+        <p class="eyebrow">
+          Personal record · Bengaluru, India
+        </p>
+        <h1>
+          Bio-data
+        </h1>
+        <p class="role">
+          Lakshmi KV · Computer Science
+          &amp;
+          Engineering
+        </p>
+      </div>
+      <div class="grid">
+        <div>
+          <section>
+            <h2>
+              Personal details
+            </h2>
+            <dl>
+              <div class="row">
+                <dt>
+                  Full name
+                </dt>
+                <dd>
+                  Lakshmi KV
+                </dd>
+              </div>
+              <div class="row">
+                <dt>
+                  Location
+                </dt>
+                <dd>
+                  Bengaluru, India
+                </dd>
+              </div>
+              <div class="row">
+                <dt>
+                  Occupation
+                </dt>
+                <dd>
+                  Engineering student
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section>
+            <h2>
+              Academic details
+            </h2>
+            <dl>
+              <div class="row">
+                <dt>
+                  Degree
+                </dt>
+                <dd>
+                  Bachelor of Engineering in Computer Science
+                  &amp;
+                  Engineering
+                </dd>
+              </div>
+              <div class="row">
+                <dt>
+                  Institution
+                </dt>
+                <dd>
+                  East Point College of Engineering, Bengaluru
+                </dd>
+              </div>
+              <div class="row">
+                <dt>
+                  Year of study
+                </dt>
+                <dd>
+                  Third year
+                </dd>
+              </div>
+            </dl>
+          </section>
+        </div>
+        <aside>
+          <section>
+            <h2>
+              Contact
+            </h2>
+            <dl>
+              <div class="row">
+                <dt>
+                  Email
+                </dt>
+                <dd>
+                  <a href="mailto:lakshmikv21006@gmail.com">
+                    lakshmikv21006@gmail.com
+                  </a>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>
+                  Phone
+                </dt>
+                <dd>
+                  <a href="tel:+919845641736">
+                    9845641736
+                  </a>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>
+                  LinkedIn
+                </dt>
+                <dd>
+                  <a href="https://linkedin.com/in/lakshmikv">
+                    linkedin.com/in/lakshmikv
+                  </a>
+                </dd>
+              </div>
+              <div class="row">
+                <dt>
+                  GitHub
+                </dt>
+                <dd>
+                  <a href="https://github.com/lakshmikv">
+                    github.com/lakshmikv
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </section>
+        </aside>
+      </div>
+    </template>
+    <script>
+// Each HTML file includes the other view so switching works offline.
+const initialView = document.body.dataset.view;
+const main = document.querySelector('main');
+const footer = document.querySelector('footer');
+const navigation = document.querySelector('.view-switch');
+const pages = {};
+pages[initialView] = main.innerHTML;
+const alternate = document.querySelector('template');
+pages[alternate.dataset.view] = alternate.innerHTML;
+
+function currentView() {
+  const name = location.hash.slice(1);
+  return Object.hasOwn(pages, name) ? name : initialView;
+}
+
+function showView() {
+  const view = currentView();
+  const label = view === 'resume' ? 'Résumé' : 'Bio-data';
+  if (document.body.dataset.view !== view) {
+    main.innerHTML = pages[view];
+    main.style.setProperty('--enter', view === 'resume' ? '-14px' : '14px');
+    main.classList.remove('entering');
+    void main.offsetWidth;
+    main.classList.add('entering');
+    window.scrollTo(0, 0);
+  }
+  document.body.dataset.view = view;
+  document.title = 'Lakshmi KV | ' + label;
+  for (const link of navigation.querySelectorAll('a')) {
+    if (link.dataset.view === view) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  footer.querySelector('span').textContent = 'Lakshmi KV · ' + label;
+  footer.querySelector('button').textContent = 'Print ' + label.toLowerCase();
+}
+
+for (const link of navigation.querySelectorAll('a')) {
+  link.href = '#' + link.dataset.view;
+}
+navigation.addEventListener('keydown', event => {
+  if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+  event.preventDefault();
+  const view = event.key === 'ArrowLeft' ? 'resume' : 'biodata';
+  const link = navigation.querySelector('[data-view="' + view + '"]');
+  link.focus();
+  link.click();
+});
+window.addEventListener('hashchange', showView);
+const printButton = footer.querySelector('button');
+printButton.hidden = false;
+printButton.addEventListener('click', () => window.print());
+showView();
+</script>
+  </body>
+</html>
